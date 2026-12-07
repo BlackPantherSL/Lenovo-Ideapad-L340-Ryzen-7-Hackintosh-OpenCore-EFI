@@ -5,6 +5,7 @@ Working macOS OpenCore EFI for Lenovo Ideapad L340-15API ( AMD Ryzen 7 3700U )
 ![macOS](https://img.shields.io/badge/macOS-Sonoma%2014.x%20(Stable)-blue?style=flat-square&logo=apple)
 ![OpenCore](https://img.shields.io/badge/Bootloader-OpenCore-green?style=flat-square)
 ![CPU](https://img.shields.io/badge/CPU-AMD%20Ryzen%207%203700U-orange?style=flat-square&logo=amd)
+![Latest Release]([https://img.shields.io/github/v/release/<your-username>/Lenovo-IdeaPad-L340-15API-Ryzen-7-3700U-Hackintosh-OpenCore-EFI?style=flat-square&color=brightgreen](https://github.com/BlackPantherSL/Lenovo-Ideapad-L340-Ryzen-7-Hackintosh-OpenCore-EFI/releases/tag/v1.0.0))
 
 Stable, daily-driver **OpenCore EFI** configuration for the **Lenovo IdeaPad L340-15API** powered by an **AMD Ryzen 7 3700U** processor and **Radeon RX Vega 10** integrated graphics. Tested and verified stable up to **macOS Sonoma**.
 
